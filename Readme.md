@@ -2,7 +2,7 @@
 <div align="center">
   <img src="images/alumni-one.png" alt="Logo" height="100" style="border-radius: 50%;">
   <h2>
-    🌐Discord Message Scheduler 📩
+    🌐Discord Message Scheduler 
   </h2>
 
 <p align="center">
